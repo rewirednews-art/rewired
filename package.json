@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "workspaces": ["studio", "web"],
+  "scripts": {
+    "dev": "npm --prefix studio run dev & npm --prefix web run dev"
+  }
+}
